@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "jvm_flags": [
+    "-Xms4G",
+    "-Xmx6G",
+    "-XX:+UseG1GC",
+    "-XX:MaxGCPauseMillis=15",
+    "-XX:+UnlockExperimentalVMOptions",
+    "-XX:G1NewSizePercent=20",
+    "-XX:G1ReservePercent=20",
+    "-XX:ParallelGCThreads=20",
+    "-XX:+AlwaysPreTouch"
+  ]
+}
